@@ -1,1 +1,0 @@
-[GIST](https://drive.google.com/file/d/0Bw8bsMS37TPzaUNQa0hOcGJRdUk/view?usp=sharing)
