@@ -1,0 +1,1 @@
+[GIST](https://docs.google.com/file/d/0Bw8bsMS37TPzaUNQa0hOcGJRdUk/edit)
